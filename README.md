@@ -2,7 +2,7 @@
 
 ### こんにちは · Chrysdale L. Soltes
 
-**Project Coordination & Full-Stack Development · BSIT-MWA @ NU MOA**
+**Project Management & Full-Stack Development · BSIT-MWA @ NU MOA**
 
 ![TypeScript](https://img.shields.io/badge/TYPESCRIPT-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/REACT-20232A?style=flat-square&logo=react&logoColor=61DAFB)
