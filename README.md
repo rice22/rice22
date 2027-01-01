@@ -1,12 +1,17 @@
 <div align="center">
-  <img src="public/rice-island.webp" width="100%" alt="A little cottage and a black cat on a winding path through the green hills of Rice Island." />
-
-  <p><sub>✦ &nbsp; FIELD NOTES FROM RICE ISLAND &nbsp; ✦</sub></p>
+  <img src="public/rice-island-banner.png" width="100%" alt="Field Notes from Rice Island — Chrysdale Soltes. Designer or developer? Yes." />
 
   <h1>Chrysdale Soltes</h1>
   <p><em>Designer or developer? Yes.</em></p>
   <p><code>PROJECT MANAGEMENT</code> · <code>UI/UX DESIGN</code> · <code>SOFTWARE DEVELOPMENT</code></p>
-  <p><a href="#things-ive-made">Portfolio</a> &nbsp;✦&nbsp; <a href="https://github.com/rice22">GitHub</a> &nbsp;✦&nbsp; <a href="mailto:solteschrysdale@gmail.com">Say hi</a></p>
+
+  <p>
+    <a href="#things-ive-made">Projects</a> &nbsp;✦&nbsp;
+    <a href="https://github.com/rice22">GitHub</a> &nbsp;✦&nbsp;
+    <a href="mailto:solteschrysdale@gmail.com">Say hi</a>
+  </p>
+
+  <p><strong><a href="https://dwell-modal-89866401.figma.site">View the full illustrated portfolio ↗</a></strong></p>
 </div>
 
 ---
