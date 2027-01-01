@@ -1,140 +1,115 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6B8F5E,100:A9C49A&height=170&section=header&text=Welcome%20to%20Rice%20Island&fontColor=F7F1E1&fontSize=38&fontAlignY=38&desc=こんにちは%20·%20Chrysdale%20L.%20Soltes&descAlignY=60&descSize=16" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:172019,50:354B38,100:6B8F5E&height=190&section=header&text=chrysdale%20soltes&fontColor=F7F1E1&fontSize=48&fontAlignY=42&desc=designer%20or%20developer%3F%20yes.&descSize=17&descAlignY=65&descColor=A9C49A" width="100%" alt="Chrysdale Soltes"/>
 
-`P R O J E C T   M A N A G E M E N T   &   U I / U X   D E S I G N I N G`
+`PROJECT MANAGEMENT` &nbsp;·&nbsp; `UI/UX DESIGN` &nbsp;·&nbsp; `SOFTWARE DEVELOPMENT`
 
-![Island Rating](https://img.shields.io/badge/Island_Rating-★★★★★-6B8F5E?style=for-the-badge&labelColor=2F4A34)
-![Class of](https://img.shields.io/badge/Class_of-2027-A9C49A?style=for-the-badge&labelColor=2F4A34)
-![Status](https://img.shields.io/badge/Status-Open_to_opportunities-E8C872?style=for-the-badge&labelColor=2F4A34)
+[PORTFOLIO](#things-ive-made) &nbsp; ✦ &nbsp; [GITHUB](https://github.com/rice22) &nbsp; ✦ &nbsp; [SAY HI](mailto:solteschrysdale@gmail.com)
 
 </div>
 
 ---
 
-## 🌿 Welcome back! Here's an overview of my island
+<div align="center">
 
-<table>
-<tr>
-<td width="68%" valign="top">
+### `rice22@nu-moa:~$ whoami`
 
-### 🍃 Overview
-
-4th-year BSIT-MWA student at **National University – Mall of Asia** and a First & Second Honor Dean's Lister. I bring structure to cross-functional teams and build user-centered web and mobile applications, combining project coordination, UI/UX sensibility, and full-stack engineering.
-
-🏕️ Currently interning as a **Project Manager** at **B&B Tech Group**
-🏝️ Serving as **4th Year Representative** for **The Silicon Assembly**
-
-</td>
-<td width="32%" align="center" valign="middle">
+</div>
 
 ```text
-   /\_/\     ✦
-  ( o.o )  ˚   *
-   > ^ <  rice22
-  ───────────────
-  C O N C E P T
-  ・calm execution
-  ・clean code
-  ・thoughtful UI
+       .      ✦           .          ✧
+   .       /\_/\\                *
+          ( o.o )      .    ✦
+           > ^ <
+
+chrysdale@rice22:~$ whoami
+
+> 4th year BSIT-MWA student at National University - MOA.
+> a project manager, designer, and developer.
+> interested in building thoughtful digital experiences.
+> turning complex requirements into organized solutions.
+
+chrysdale@rice22:~$ cat current_status.txt
+
+> currently interning as a Project Manager @ B&B Tech Group.
+> serving as 4th Year Representative @ The Silicon Assembly.
+> open to internships, collaborations, and new opportunities.
+
+chrysdale@rice22:~$ ls ./interests
+
+project-management/  ui-ux-design/  frontend/
+full-stack/          mobile-dev/    creative-tech/
 ```
 
-</td>
-</tr>
-</table>
+<div align="center">
 
-```text
-🏠 rice22@nu-moa
-────────────────────────────────────────────
-Education  • BSIT - Mobile & Web Applications (NU MOA, Class of 2027)
-Current    • PM Intern (B&B Tech Group) · 4th Year Rep (The Silicon Assembly)
-Keywords   • Project Coordination · UI/UX Design · Full-Stack Web & Mobile
-```
+*currently learning, building, coordinating, and figuring things out.*
+
+`CALM EXECUTION` &nbsp; · &nbsp; `CLEAN CODE` &nbsp; · &nbsp; `THOUGHTFUL UI`
+
+</div>
 
 ---
 
-## 🧺 Collections · Skills & Technologies
+## things i've made
+
+<sub>✳ selected projects · a collection of ideas turned into working applications</sub>
 
 <table>
 <tr>
-<th align="center">🐟 Development</th>
-<th align="center">🦋 Backend & Data</th>
-<th align="center">🐚 Design & Workflow</th>
-</tr>
-<tr>
-<td valign="top">
-
-![TypeScript](https://img.shields.io/badge/TypeScript-2F4A34?style=flat-square&logo=typescript&logoColor=F7F1E1)
-![JavaScript](https://img.shields.io/badge/JavaScript-2F4A34?style=flat-square&logo=javascript&logoColor=F7F1E1)
-<br>
-![React](https://img.shields.io/badge/React_/_Native-2F4A34?style=flat-square&logo=react&logoColor=F7F1E1)
-![HTML5](https://img.shields.io/badge/HTML_&_CSS-2F4A34?style=flat-square&logo=html5&logoColor=F7F1E1)
-<br>
-![Python](https://img.shields.io/badge/Python-2F4A34?style=flat-square&logo=python&logoColor=F7F1E1)
-![Java](https://img.shields.io/badge/Java-2F4A34?style=flat-square&logo=openjdk&logoColor=F7F1E1)
-
-</td>
-<td valign="top">
-
-![Node.js](https://img.shields.io/badge/Node.js-6B8F5E?style=flat-square&logo=nodedotjs&logoColor=F7F1E1)
-![Flask](https://img.shields.io/badge/Flask-6B8F5E?style=flat-square&logo=flask&logoColor=F7F1E1)
-<br>
-![MongoDB](https://img.shields.io/badge/MongoDB-6B8F5E?style=flat-square&logo=mongodb&logoColor=F7F1E1)
-![MySQL](https://img.shields.io/badge/MySQL-6B8F5E?style=flat-square&logo=mysql&logoColor=F7F1E1)
-<br>
-![Git](https://img.shields.io/badge/Git_&_GitHub-6B8F5E?style=flat-square&logo=git&logoColor=F7F1E1)
-![Postman](https://img.shields.io/badge/Postman-6B8F5E?style=flat-square&logo=postman&logoColor=F7F1E1)
-
-</td>
-<td valign="top">
-
-![Figma](https://img.shields.io/badge/Figma-A9C49A?style=flat-square&logo=figma&logoColor=2F4A34)
-![Canva](https://img.shields.io/badge/Canva-A9C49A?style=flat-square&logo=canva&logoColor=2F4A34)
-<br>
-![Photoshop](https://img.shields.io/badge/Photoshop-A9C49A?style=flat-square&logo=adobephotoshop&logoColor=2F4A34)
-![Unity](https://img.shields.io/badge/Unity-A9C49A?style=flat-square&logo=unity&logoColor=2F4A34)
-<br>
-![M365](https://img.shields.io/badge/Microsoft_365-A9C49A?style=flat-square&logo=microsoftoffice&logoColor=2F4A34)
-![VS Code](https://img.shields.io/badge/VS_Code-A9C49A?style=flat-square&logo=visualstudiocode&logoColor=2F4A34)
-
-</td>
-</tr>
-</table>
-
----
-
-## 📋 Tasks · Selected Projects
-
-<table>
-<tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
 ### 👗 FABRIQ
-*Project Manager & Lead UI/UX / Frontend Developer*
 
-Smart multi-branch gown rental management system with 3D customization for Hannah Vanessa Dress Shop. Led a team of 4 across web and mobile.
+**Smart Gown Rental Management System**
+
+A multi-branch gown rental management platform for Hannah Vanessa Dress Shop, combining rental operations, custom orders, inventory, appointments, and interactive 3D gown customization.
+
+**Role:** Project Manager · Lead UI/UX & Frontend Developer
 
 `React Native` `React.js` `TypeScript` `Node.js` `MongoDB Atlas` `Three.js` `Gemini API`
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
 ### 🗾 GoJapan
-*Full-Stack Developer & UI/UX Designer*
 
-Interactive modern Japan travel guide with a hero card carousel, seasonal shoji-door transitions, an interactive SVG prefecture map, Framer Motion animations, and review CRUD.
+**Interactive Japan Travel Guide**
+
+A modern travel guide featuring a hero card carousel, seasonal shoji-door transitions, an interactive SVG prefecture map, Framer Motion animations, and review management.
+
+**Role:** Full-Stack Developer · UI/UX Designer
 
 `React 18` `TypeScript` `React Query` `Node.js` `MongoDB` `JWT`
 
 </td>
-<td width="33%" valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### 🎞️ Studio Ghibli IMDb
-*UI/UX Designer & Full-Stack Developer*
 
-Filmography discovery, watchlist, and community review platform.
+**Film Discovery & Community Platform**
+
+A filmography discovery platform with watchlists and community reviews, designed to make exploring and keeping track of films easier.
+
+**Role:** UI/UX Designer · Full-Stack Developer
 
 `React.js` `Context API` `Node.js` `Express.js` `MongoDB`
+
+</td>
+<td width="50%" valign="top">
+
+### 🍽️ Foodie Soltie 2.0
+
+**Digital Restaurant Management System**
+
+An all-in-one restaurant management solution designed to streamline ordering, kitchen operations, billing, inventory, and reporting.
+
+**Focus:** Project Coordination · System Design · Development
+
+`Web Development` `UI/UX` `Database Management` `Automation`
 
 </td>
 </tr>
@@ -142,22 +117,98 @@ Filmography discovery, watchlist, and community review platform.
 
 ---
 
-## 🗒️ Notes · Experience
+## the toolbox
 
-| Period | Role & Organization | Highlights |
-| :--- | :--- | :--- |
-| **Jul 2026 – Present** | **4th Year Representative**<br>*The Silicon Assembly · NU MOA* | Mentors council officers and executives; streamlines batch-wide communications and announcements. |
-| **Jul 2025 – May 2026** | **VP for External Relations**<br>*The Silicon Assembly · NU MOA* | Managed 10+ external partnerships, guest speaker logistics, and sponsor/booth onboarding (100% sponsor satisfaction). |
-| **Jul 2024 – May 2025** | **Technical Committee**<br>*The Silicon Assembly · NU MOA* | Operated photobooths across 5+ events (100+ participants) and handled on-site computer, mixer, and AV troubleshooting. |
+<sub>✳ technologies, frameworks, and tools i've worked with</sub>
+
+### development
+
+<p>
+<img src="https://img.shields.io/badge/TypeScript-354B38?style=flat-square&logo=typescript&logoColor=F7F1E1"/>
+<img src="https://img.shields.io/badge/JavaScript-354B38?style=flat-square&logo=javascript&logoColor=F7F1E1"/>
+<img src="https://img.shields.io/badge/React-354B38?style=flat-square&logo=react&logoColor=F7F1E1"/>
+<img src="https://img.shields.io/badge/React_Native-354B38?style=flat-square&logo=react&logoColor=F7F1E1"/>
+<img src="https://img.shields.io/badge/HTML5-354B38?style=flat-square&logo=html5&logoColor=F7F1E1"/>
+<img src="https://img.shields.io/badge/CSS3-354B38?style=flat-square&logo=css3&logoColor=F7F1E1"/>
+<img src="https://img.shields.io/badge/Python-354B38?style=flat-square&logo=python&logoColor=F7F1E1"/>
+<img src="https://img.shields.io/badge/Java-354B38?style=flat-square&logo=openjdk&logoColor=F7F1E1"/>
+</p>
+
+### backend & database
+
+<p>
+<img src="https://img.shields.io/badge/Node.js-6B8F5E?style=flat-square&logo=nodedotjs&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/Express.js-6B8F5E?style=flat-square&logo=express&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/Flask-6B8F5E?style=flat-square&logo=flask&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/MongoDB-6B8F5E?style=flat-square&logo=mongodb&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/MySQL-6B8F5E?style=flat-square&logo=mysql&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/Git-6B8F5E?style=flat-square&logo=git&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/Postman-6B8F5E?style=flat-square&logo=postman&logoColor=FFFFFF"/>
+</p>
+
+### design & workflow
+
+<p>
+<img src="https://img.shields.io/badge/Figma-A9C49A?style=flat-square&logo=figma&logoColor=25372A"/>
+<img src="https://img.shields.io/badge/Canva-A9C49A?style=flat-square&logo=canva&logoColor=25372A"/>
+<img src="https://img.shields.io/badge/Photoshop-A9C49A?style=flat-square&logo=adobephotoshop&logoColor=25372A"/>
+<img src="https://img.shields.io/badge/Unity-A9C49A?style=flat-square&logo=unity&logoColor=25372A"/>
+<img src="https://img.shields.io/badge/Microsoft_365-A9C49A?style=flat-square&logo=microsoftoffice&logoColor=25372A"/>
+<img src="https://img.shields.io/badge/VS_Code-A9C49A?style=flat-square&logo=visualstudiocode&logoColor=25372A"/>
+</p>
+
+---
+
+## things i've been part of
+
+<sub>✳ experience · leadership · collaboration</sub>
+
+| Period | Role & Organization | What I did |
+|:--|:--|:--|
+| **Jul 2026 – Present** | **4th Year Representative** · The Silicon Assembly, NU MOA | Mentoring council officers and executives; facilitating batch-wide communications and announcements. |
+| **Jul 2025 – May 2026** | **VP for External Relations** · The Silicon Assembly, NU MOA | Managed 10+ external partnerships, guest speaker logistics, and sponsor/booth onboarding. |
+| **Jul 2024 – May 2025** | **Technical Committee** · The Silicon Assembly, NU MOA | Supported 5+ events, operated photobooths, and handled on-site computer, mixer, and AV troubleshooting. |
+| **Present** | **Project Manager Intern** · B&B Tech Group | Supporting project coordination and development workflows in an international technology environment. |
+
+---
+
+## a little more about me
+
+```text
+chrysdale@rice22:~$ cat about_me.json
+
+{
+  "name": "Chrysdale L. Soltes",
+  "alias": "Dale",
+  "username": "rice22",
+  "education": "BSIT - Mobile & Web Applications",
+  "university": "National University - MOA",
+  "graduation": "Class of 2027",
+  "interests": [
+    "Project Management",
+    "UI/UX Design",
+    "Software Development",
+    "Creative Technology"
+  ],
+  "currently": "building things and learning along the way",
+  "fun_fact": "I like organizing chaos into something meaningful."
+}
+```
 
 ---
 
 <div align="center">
 
-> 🌱 *Tip of the day: plant more trees, and ship cleaner code.*
+### let's build something meaningful.
 
-`C O N T A C T` · [solteschrysdale@gmail.com](mailto:solteschrysdale@gmail.com) · [github.com/rice22](https://github.com/rice22)
+*Good ideas deserve thoughtful execution.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A9C49A,100:6B8F5E&height=100&section=footer" width="100%" alt="footer"/>
+`C O N T A C T`
+
+[EMAIL](mailto:solteschrysdale@gmail.com) &nbsp; ✦ &nbsp; [GITHUB](https://github.com/rice22)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6B8F5E,100:172019&height=110&section=footer" width="100%" alt="footer"/>
+
+<sub>© 2027 · rice island · made with curiosity and a little bit of caffeine.</sub>
 
 </div>
