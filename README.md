@@ -1,5 +1,5 @@
 <div align="center">
-    <img src="public/rice-island-banner.png" width="100%" alt="Field Notes from Rice Island — Chrysdale Soltes. Designer or developer? Yes." />
+   
   </a>
 
   <h1>Chrysdale Soltes</h1>
