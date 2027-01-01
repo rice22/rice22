@@ -1,5 +1,4 @@
 <div align="center">
-  <a href="https://dwell-modal-89866401.figma.site/">
     <img src="public/rice-island-banner.png" width="100%" alt="Field Notes from Rice Island — Chrysdale Soltes. Designer or developer? Yes." />
   </a>
 
